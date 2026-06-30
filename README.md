@@ -73,5 +73,3 @@ This project demonstrates:
 
 * Works only with integer values.
 * Does not check for division by zero.
-
-This project is open-source and available for learning and educational purposes.
